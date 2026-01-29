@@ -15,7 +15,7 @@ device.name2=Redmi Note 4
 device.name3=Redmi Note 4x
 device.name4=redmi note 4
 device.name5=
-supported.versions=10,11,12,12.1,13,14,15
+supported.versions=11,12,12.1,13,14,15,16
 supported.patchlevels=
 '; } # end properties
 
